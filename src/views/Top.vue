@@ -203,10 +203,12 @@
   </div>
 </template>
 
-<script>
-  export default {
-    name: 'Top'
-  }
+<script lang="ts">
+  import { defineComponent } from 'vue'
+
+  export default defineComponent({
+    name: 'TopView'
+  })
 </script>
 
 <style>
